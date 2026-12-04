@@ -1,0 +1,6 @@
+{
+  "name": "ATLAS",
+  "description": "Four-wheel AI robot controller with ESP32 Wi-Fi telemetry, obstacle protection, Follow My Phone tracking, and secure Gemini voice assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

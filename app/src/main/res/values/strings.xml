@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">ATLAS</string>
+    <string name="nav_drive">Drive</string>
+    <string name="nav_follow">Follow</string>
+    <string name="nav_gemini">Gemini AI</string>
+    <string name="nav_link">Link</string>
+    <string name="estop_label">E-STOP</string>
+    <string name="estop_engaged">E-STOP ENGAGED</string>
+    <string name="estop_reset">RESET E-STOP</string>
+    <string name="mode_manual">MANUAL</string>
+    <string name="mode_auto">AUTO</string>
+    <string name="mode_follow">FOLLOW ME</string>
+    <string name="obstacle_protection_title">Obstacle Protection</string>
+    <string name="obstacle_protection_desc">Enforced on ESP32 motor controller in all modes</string>
+    <string name="controller_safety_banner">ESP32 SAFETY INTERLOCK ACTIVE</string>
+    <string name="esp32_ip_label">ESP32 IP Address</string>
+    <string name="esp32_port_label">Port</string>
+    <string name="connect_button">Connect</string>
+    <string name="disconnect_button">Disconnect</string>
+    <string name="scan_hotspot_button">Scan Hotspot</string>
+    <string name="hotspot_settings_button">Hotspot Settings</string>
+    <string name="gemini_prompt_hint">Ask ATLAS or command via voice…</string>
+    <string name="voice_listening">Listening… speak now</string>
+    <string name="follow_start">Start Follow Tracking</string>
+    <string name="follow_stop">Stop Follow Tracking</string>
+</resources>
